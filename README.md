@@ -71,3 +71,7 @@ Right-click the tray icon and choose **Open settings file**. After a change, exi
 | `Overlay.cs` | The black, always-on-top window that never takes focus |
 | `Backlight.cs` | Brightness control over DDC/CI, with crash recovery |
 | `Settings.cs` | Settings file and hotkey parsing |
+
+## License
+
+[MIT](LICENSE)

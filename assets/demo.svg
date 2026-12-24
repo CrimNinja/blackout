@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" role="img" aria-label="Before: the TV and both side monitors are lit. After pressing Ctrl+Alt+B: only the TV is lit.">
+  <defs>
+    <linearGradient id="movie" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="0.55" stop-color="#9d3f7c"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <g id="tv">
+      <rect x="96" y="50" width="188" height="110" rx="5" fill="url(#movie)" stroke="#475569" stroke-width="4"/>
+      <path d="M178 88 L178 122 L208 105 Z" fill="#fff"/>
+      <path d="M150 172 H230" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="stands" stroke="#475569" stroke-width="4" stroke-linecap="round">
+      <path d="M32 160 H60 M320 160 H348"/>
+    </g>
+  </defs>
+  <rect width="880" height="250" rx="14" fill="#0f172a"/>
+
+  <g transform="translate(20 10)">
+    <use href="#tv"/><use href="#stands"/>
+    <g fill="#f8fafc" stroke="#475569" stroke-width="4">
+      <rect x="6" y="95" width="80" height="54" rx="4"/>
+      <rect x="294" y="95" width="80" height="54" rx="4"/>
+    </g>
+    <g stroke="#94a3b8" stroke-width="4" stroke-linecap="round">
+      <path d="M18 110 H66 M18 122 H74 M18 134 H54 M306 110 H354 M306 122 H362 M306 134 H342"/>
+    </g>
+  </g>
+
+  <g transform="translate(480 10)">
+    <use href="#tv"/><use href="#stands"/>
+    <g fill="#000" stroke="#475569" stroke-width="4">
+      <rect x="6" y="95" width="80" height="54" rx="4"/>
+      <rect x="294" y="95" width="80" height="54" rx="4"/>
+    </g>
+  </g>
+
+  <path d="M416 115 H456 M446 105 L457 115 L446 125" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#cbd5e1">
+    <text x="210" y="222">Normal</text>
+    <text x="670" y="222">Ctrl + Alt + B</text>
+  </g>
+</svg>
